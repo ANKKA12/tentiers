@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get the TenTiers mod</title>
+  <meta name="description" content="Download the TenTiers tier tagger for Minecraft and see everyone's tier above their head.">
+  <meta name="theme-color" content="#15121D">
+  <link rel="icon" href="../assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="../"><img src="../assets/wordmark.svg" alt="TenTiers" width="168" height="26"></a>
+    <nav>
+      <a href="../#leaderboard">Leaderboard</a>
+      <a href="./" aria-current="page">Get the mod</a>
+      <a class="button small" data-discord href="https://discord.com">Join Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="get wrap">
+      <div>
+        <h1>See every tier in game</h1>
+        <p>The mod puts each tested player's tier above their head and in the tab list, on every server you join.</p>
+        <div class="actions">
+          <a class="button" href="../downloads/tentiers-tagger-26.4.jar" download>Download for 26.4</a>
+          <a class="button" href="../downloads/tentiers-tagger-1.21.11.jar" download>Download for 1.21.11</a>
+        </div>
+        <p class="note">For Minecraft Java Edition with Fabric. Pick the file that matches your game version.</p>
+      </div>
+      <img class="shot" src="../assets/ingame.jpg" width="1436" height="558"
+           alt="Three players in Minecraft with their tiers above their heads: HT2, HT1 and LT3">
+    </section>
+
+    <section class="wrap">
+      <h2>Install it</h2>
+      <ol class="steps four">
+        <li><h3>Install Fabric</h3><p>Get the installer from <a href="https://fabricmc.net/use/installer/">fabricmc.net</a>, choose your Minecraft version and press Install.</p></li>
+        <li><h3>Get Fabric API</h3><p>Download it from <a href="https://modrinth.com/mod/fabric-api/versions">Modrinth</a> for the same Minecraft version.</p></li>
+        <li><h3>Add both files</h3><p>Press <kbd>Win</kbd> + <kbd>R</kbd>, enter <code>%appdata%\.minecraft</code> and put both files in the <code>mods</code> folder. Make the folder if it isn't there.</p></li>
+        <li><h3>Start Fabric</h3><p>Pick the Fabric profile in the Minecraft launcher and press Play. Tiers load by themselves.</p></li>
+      </ol>
+    </section>
+
+    <section class="wear wrap">
+      <div>
+        <h2>Choose the rank you wear</h2>
+        <p>Press <kbd>.</kbd> in game to pick which of your own tiers shows above your head, or go untiered. Everyone with the mod sees your choice. You can change the key in Controls.</p>
+      </div>
+      <img class="shot" src="../assets/menu.png" width="640" height="344"
+           alt="The rank menu in Minecraft with the options LT3 Sword, HT4 Mace and Untiered">
+    </section>
+
+    <section class="wrap">
+      <h2>Commands</h2>
+      <dl class="commands">
+        <div><dt>/tentiers show sword</dt><dd>Show one gamemode for everyone. Press Tab to see them all.</dd></div>
+        <div><dt>/tentiers show best</dt><dd>Show the tier each player wears.</dd></div>
+        <div><dt>/tentiers player Name</dt><dd>List all the tiers of one player.</dd></div>
+        <div><dt>/tentiers nametags false</dt><dd>Hide the tiers above heads.</dd></div>
+        <div><dt>/tentiers tablist false</dt><dd>Hide the tiers in the tab list.</dd></div>
+        <div><dt>/tentiers</dt><dd>Check that the mod is connected.</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>TenTiers is a community project. It isn't made by or connected to Mojang or Microsoft.</p>
+  </footer>
+  <script src="../assets/config.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
