@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TenTiers: Minecraft PvP tier list</title>
+  <meta name="description" content="Get tested in ten Minecraft PvP gamemodes and see where you rank, from LT5 to HT1.">
+  <meta name="theme-color" content="#15121D">
+  <meta property="og:title" content="TenTiers: what tier are you?">
+  <meta property="og:description" content="Get tested in ten Minecraft PvP gamemodes and see where you rank.">
+  <meta property="og:image" content="https://ankka12.github.io/tentiers/assets/share.jpg">
+  <meta property="og:url" content="https://ankka12.github.io/tentiers/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#leaderboard">Skip to the leaderboard</a>
+  <header class="bar">
+    <a class="brand" href="./"><img src="assets/wordmark.svg" alt="TenTiers" width="168" height="26"></a>
+    <nav>
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="setup/">Get the mod</a>
+      <a class="button small" data-discord href="https://discord.com">Join Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1><img src="assets/headline.svg" alt="What tier are you?" width="1290" height="374"></h1>
+        <p>Play a 1v1 against a tester in any of ten PvP gamemodes. They place you somewhere between LT5 and HT1.</p>
+        <div class="actions">
+          <a class="button" data-discord href="https://discord.com">Join the Discord</a>
+          <a class="button quiet" href="setup/">Get the mod</a>
+        </div>
+      </div>
+      <ol class="stairs" id="stairs" aria-label="Players by their best tier, lowest to highest"></ol>
+    </section>
+
+    <section class="board wrap" id="leaderboard">
+      <div class="board-head">
+        <h2>Leaderboard</h2>
+        <label class="search"><span class="sr">Find a player</span>
+          <input id="search" type="search" placeholder="Find a player" autocomplete="off" spellcheck="false"></label>
+      </div>
+      <div class="modes" id="modes" role="group" aria-label="Choose a gamemode"></div>
+      <div id="results" aria-live="polite"><p class="empty">Loading the tiers.</p></div>
+      <noscript><p class="empty">The leaderboard needs JavaScript.</p></noscript>
+    </section>
+
+    <section class="how wrap">
+      <h2>How to get tested</h2>
+      <ol class="steps">
+        <li><h3>Verify</h3><p>Join our verification server in Minecraft. It gives you a code to enter in Discord, so nobody can use your name.</p></li>
+        <li><h3>Join a waitlist</h3><p>Pick a gamemode in Discord. When it's your turn, a tester opens a private channel with you.</p></li>
+        <li><h3>Play</h3><p>After the match the tester sets your tier. It shows up here, and above your head for everyone using the mod.</p></li>
+      </ol>
+      <a class="button" data-discord href="https://discord.com">Join the Discord</a>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>TenTiers is a community project. It isn't made by or connected to Mojang or Microsoft.</p>
+    <p>Player heads by <a href="https://mc-heads.net">mc-heads.net</a></p>
+  </footer>
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
