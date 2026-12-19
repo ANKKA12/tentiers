@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(4 4) scale(0.875)"><g transform="translate(32 32) scale(1.0) rotate(45) translate(-32 -32)">
+      <path d="M32,-9 L24,2 V42 H32Z" fill="#A6E3FF"/><path d="M32,-9 L40,2 V42 H32Z" fill="#4AA8EC"/>
+      <rect x="28" y="50" width="8" height="14" fill="#2A5E93"/>
+      <path d="M15,40 H49 L46,50 H18Z" fill="#2F7FC6"/><circle cx="32" cy="67" r="6" fill="#4AA8EC"/></g></g></svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(4 4) scale(0.875)"><g transform="translate(32 32) scale(1.0) rotate(45) translate(-32 -32)">
+      <rect x="28" y="16" width="8" height="60" rx="4" fill="#A8623B"/><path d="M32,16 H36 V76 H32Z" fill="#7A4226"/>
+      <path d="M32,-15 L18,10 L26,25 H32Z" fill="#FFD9B8"/><path d="M32,-15 L46,10 L38,25 H32Z" fill="#F08A4B"/>
+      <path d="M21,23 H43 L46,32 L32,43 L18,32Z" fill="#E23B3B"/><path d="M32,23 H43 L46,32 L32,43Z" fill="#B3252D"/></g></g></svg>
