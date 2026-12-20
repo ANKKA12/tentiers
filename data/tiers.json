@@ -1,5 +1,13 @@
 {
  "players": {
+  "86d29446-aa2b-4a65-af04-1bab959bbf77": {
+   "name": "ColisKing",
+   "best": "LT5",
+   "points": 1,
+   "tiers": {
+    "uhc": "LT5"
+   }
+  },
   "f98aebc4-ff13-4b2b-82ac-d68ab95afc90": {
    "name": "Ankzx",
    "best": "LT3",
