@@ -67,7 +67,7 @@ function drawOverall(players) {
   return el("ol", { class: "rows" }, ...players.map((player) => el("li", { class: "row" },
     el("span", { class: "place" }, player.place),
     head(player.uuid, 44),
-    el("span", { class: "who" }, el("b", {}, player.name), el("span", {}, `${player.points} points`)),
+    el("span", { class: "who" }, el("b", {}, player.name), el("span", {}, `${player.points} ${player.points === 1 ? "point" : "points"}`)),
     el("ul", { class: "chips" }, ...modes.filter(([id]) => player.tiers[id]).map(([id, name]) =>
       el("li", { class: `chip ${player.tiers[id].toLowerCase()}`, title: name },
         modeIcon(id), el("span", { class: "sr" }, name), player.tiers[id]))))));
