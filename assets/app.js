@@ -34,11 +34,14 @@ async function loadPlayers() {
   const owner = location.hostname.match(/^([\w-]+)\.github\.io$/);
   if (owner) {
     const repository = location.pathname.split("/")[1] || location.hostname;
-    sources.unshift(`https://raw.githubusercontent.com/${owner[1]}/${repository}/HEAD/data/tiers.json`);
+    // The first one is at most a minute old but limits visitors, the second can be five minutes old.
+    sources.unshift(`https://api.github.com/repos/${owner[1]}/${repository}/contents/data/tiers.json`,
+      `https://raw.githubusercontent.com/${owner[1]}/${repository}/HEAD/data/tiers.json`);
   }
   for (const source of sources) {
     try {
-      const response = await fetch(source, { cache: "no-cache" });
+      const headers = source.includes("api.github.com") ? { Accept: "application/vnd.github.raw+json" } : {};
+      const response = await fetch(source, { cache: "no-cache", headers });
       if (!response.ok) continue;
       const { players } = await response.json();
       return Object.entries(players)
